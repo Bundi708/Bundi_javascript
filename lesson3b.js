@@ -16,5 +16,5 @@
 let x=11;
 while(x>0){
     x--
-    console.log(x )
+    console.log(x)
 }
